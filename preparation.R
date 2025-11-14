@@ -24,8 +24,6 @@ pacman::p_load(
 
 # set paths
 suf <- file.path("<path>", "<to>", "<suf>")
-restricted <- file.path("<path>", "<to>", "<restricted>")
-
 contact_path <- file.path("<path>", "<to>", "<folder>", "<where>", "<contact.dta>", "<lives>")
 
 ################################################################ PATHS END
@@ -168,3 +166,4 @@ experiment_data <- bm_ref_pbrutto %>%
   )
 
 ################################################################ MERGE END
+
