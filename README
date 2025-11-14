@@ -1,0 +1,11 @@
+####
+Run the scripts manually in the following order, within the same R environment:
+
+1. preparation.R
+2. table1.R
+3. plot_grid.R
+4. regressions.R
+5. field_completion_plot.R
+
+PATHS NEED TO BE ADJUSTED IN 'preparation.R' (lines 23-31)!
+####
