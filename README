@@ -8,4 +8,8 @@ Run the scripts manually in the following order, within the same R environment:
 5. field_completion_plot.R
 
 PATHS NEED TO BE ADJUSTED IN 'preparation.R' (lines 23-31)!
+
+If you have the ‘contact.dta’ file, change FALSE to TRUE in line 48 of ‘preparation.R’.
+Otherwise, ‘field_completion_plot.R’ will not be runnable.
 ####
+
